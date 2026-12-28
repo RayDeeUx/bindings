@@ -1420,7 +1420,8 @@ class ButtonSprite : cocos2d::CCSprite {
     cocos2d::CCLabelBMFont* m_label;
     cocos2d::CCSprite* m_subSprite;
     cocos2d::CCSprite* m_subBGSprite;
-    cocos2d::extension::CCScale9Sprite* m_BGSprite;
+	[[renamed_from(m_BGSprite)]]
+    cocos2d::extension::CCScale9Sprite* m_bgSprite;
     cocos2d::CCPoint m_textOffset;
     cocos2d::CCPoint m_spritePosition;
     std::string m_caption;
@@ -7792,7 +7793,7 @@ class GameLevelManager : cocos2d::CCNode {
     void parseRestoreData(std::string str) = win inline, imac 0x581310, m1 0x4d2fc4, ios inline;
     void performNetworkTest() = win inline, imac 0x51bde0, m1 0x4769a0;
     void ProcessHttpRequest(std::string endpoint, std::string params, std::string tag, GJHttpType httpType) = win 0x2192d0, imac 0x51c140, m1 0x476d14, ios 0x912e0;
-    void processOnDownloadLevelCompleted(std::string response, std::string tag, bool update) = win 0x232220;
+    void processOnDownloadLevelCompleted(std::string response, std::string tag, bool update) = win 0x232220, imac 0x55f180, m1 0x4b32c4, ios 0xb9b2c;
     void prunePlatformerJournalKeys(std::vector<std::pair<std::string, int>> const& keys) = win 0x223eb0;
     void purgeFriendRequestSearchCache(bool, int) = win 0x2583d0;
     void purgeUnusedLevels() = win 0x222670, imac 0x54b9e0, m1 0x4a1800;
@@ -16192,7 +16193,7 @@ class LevelSettingsLayer : FLAlertLayer, ColorSelectDelegate, SelectArtDelegate,
     void createToggleButton(std::string label, cocos2d::SEL_MenuHandler selector, bool toggled, cocos2d::CCMenu* menu, cocos2d::CCPoint position) = win 0x45a560, imac 0x258350, m1 0x200ad4;
     bool init(LevelSettingsObject* object, LevelEditorLayer* layer) = win 0x457b10, imac 0x2556c0, m1 0x1fe114, ios 0x20a970;
     void onBGArt(cocos2d::CCObject* sender) = win 0x45ae30, imac 0x2580b0, m1 0x200878, ios 0x20cc30;
-    void onClose(cocos2d::CCObject* sender) = win 0x45aa20, imac 0x258240, m1 0x2009d8;
+    void onClose(cocos2d::CCObject* sender) = win 0x45aa20, imac 0x258240, m1 0x2009d8, ios 0x20cd2c;
     void onCol(cocos2d::CCObject* sender) = win 0x45ac20, imac 0x257b60, m1 0x200380;
     void onDisable(cocos2d::CCObject* sender) = win 0x45a7c0, imac 0x258560, m1 0x200d2c;
     void onFGArt(cocos2d::CCObject* sender) = win 0x45af00, imac 0x2581e0, m1 0x20097c, ios 0x20ccd0;
